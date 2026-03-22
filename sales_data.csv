@@ -1,0 +1,107 @@
+Date,Branch,Product Name,Quality,Price (LKR),Total Amount
+,,,,,
+2024-06-01,Kandy Main,Lipstick,6,2345.26,14071.56
+2024-06-01,Jaffna Central,Mascara,3,3456.78,10370.34
+2024-06-01,Negombo Beach,Eyeshadow,8,1234.56,9876.48
+2024-06-01,Galle Fort,Foundation,4,4567.89,18271.56
+2024-06-01,Batticaloa Central,Blush,7,3456.78,24197.46
+2024-06-01,Kalutara South,Nail Polish,5,1234.56,6172.8
+2024-06-01,Anuradhapura Main,Body Lotion,2,4567.89,9135.78
+2024-06-01,Trincomalee Main,Perfume,9,3456.78,31111.02
+2024-06-01,Colombo Central,Lipstick,1,1234.56,1234.56
+2024-06-01,Ratnapura Town,Mascara,3,4567.89,13703.67
+2024-06-01,Kandy Main,Nail Polish,2,1234.56,2469.12
+2024-06-01,Jaffna Central,Body Lotion,4,3456.78,13827.12
+2024-06-01,Negombo Beach,Perfume,7,1234.56,8641.92
+2024-06-01,Galle Fort,Lipstick,5,4567.89,22839.45
+2024-06-01,Batticaloa Central,Mascara,1,3456.78,3456.78
+2024-06-01,Kalutara South,Eyeshadow,3,1234.56,3703.68
+2024-06-01,Anuradhapura Main,Foundation,8,4567.89,36543.12
+2024-06-01,Trincomalee Main,Blush,6,3456.78,20740.68
+2024-06-01,Colombo Central,Nail Polish,2,1234.56,2469.12
+2024-06-01,Ratnapura Town,Body Lotion,4,4567.89,18271.56
+2024-06-01,Galle Fort,Lipstick,7,3456.78,24197.46
+2024-06-01,Batticaloa Central,Mascara,5,1234.56,6172.8
+2024-06-01,Kalutara South,Eyeshadow,2,4567.89,9135.78
+2024-06-01,Anuradhapura Main,Foundation,9,3456.78,31111.02
+2024-06-01,Trincomalee Main,Blush,1,1234.56,1234.56
+2024-06-01,Colombo Central,Nail Polish,3,4567.89,13703.67
+2024-06-01,Ratnapura Town,Body Lotion,8,3456.78,27654.24
+2024-06-01,Kandy Main,Perfume,6,1234.56,7407.36
+2024-06-01,Jaffna Central,Lipstick,4,4567.89,18271.56
+2024-06-01,Negombo Beach,Mascara,7,3456.78,24197.46
+2024-06-01,Galle Fort,Nail Polish,2,1234.56,2469.12
+2024-06-01,Batticaloa Central,Body Lotion,4,3456.78,13827.12
+2024-06-01,Kalutara South,Perfume,7,1234.56,8641.92
+2024-06-01,Anuradhapura Main,Lipstick,5,4567.89,22839.45
+2024-06-01,Trincomalee Main,Mascara,1,3456.78,3456.78
+2024-06-01,Colombo Central,Eyeshadow,3,1234.56,3703.68
+2024-06-01,Ratnapura Town,Foundation,8,4567.89,36543.12
+2024-06-01,Kandy Main,Blush,6,3456.78,20740.68
+2024-06-01,Negombo Beach,Nail Polish,2,1234.56,2469.12
+2024-06-01,Jaffna Central,Body Lotion,4,4567.89,18271.56
+2024-06-01,Colombo Central,Lipstick,5,1000.00,5000.00
+2024-06-01,Negombo Beach,Mascara,3,800.00,2400.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
+2024-06-01,Colombo Central,Lipstick,3,1000.00,3000.00
+2024-06-01,Negombo Beach,Mascara,5,800.00,4000.00
+2024-06-01,Kandy Main,Eyeshadow,8,1200.00,9600.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Galle Fort,Foundation,2,1500.00,3000.00
+2024-06-01,Batticaloa Central,Blush,6,700.00,4200.00
+2024-06-01,Kalutara South,Nail Polish,4,900.00,3600.00
+2024-06-01,Anuradhapura Main,Body Lotion,7,1100.00,7700.00
+2024-06-01,Trincomalee Main,Perfume,1,2000.00,2000.00
